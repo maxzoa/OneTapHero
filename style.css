@@ -1,0 +1,28 @@
+body{
+  margin:0;
+  background:#111;
+  color:white;
+  text-align:center;
+  font-family:Arial;
+}
+
+h1{
+  margin:10px;
+  color:#ff4444;
+}
+
+#score,#record{
+  margin:5px;
+}
+
+#info{
+  margin:10px;
+  opacity:0.7;
+}
+
+canvas{
+  background:#222;
+  display:block;
+  margin:auto;
+  border-radius:10px;
+}
